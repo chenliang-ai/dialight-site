@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialight: everyday life on dialysis, made easier</title>
+<meta name="description" content="Dialight helps families living with dialysis decide what to cook, find people who understand, and plan time away from home.">
+<link rel="canonical" href="https://dialighthealth.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dialight">
+<meta property="og:url" content="https://dialighthealth.com/">
+<meta property="og:title" content="Dialight: everyday life on dialysis, made easier">
+<meta property="og:description" content="Meals that fit the latest lab report, people who understand, and trips planned around dialysis.">
+<meta property="og:image" content="https://dialighthealth.com/media/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Dialight logo, the purple mascot eating from a bowl, and three app screens">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&family=Newsreader:opsz,wght@6..72,400..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#161514;--sub:#5E4E4C;--bg:#FDF5F1;--card:#FFFAF7;--line:#E0D0C3;--peach:#F8DDBB;--orange:#FB9E4B;--deep:#A85E16;--lilac:#EDE4FA;--pink:#FBE0DC;--serif:"Newsreader",Georgia,serif;--sans:"Atkinson Hyperlegible Next",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.022em;text-wrap:balance}
+a{color:inherit;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:4px}
+:focus-visible{outline:3px solid #7E5CC4;outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 14px}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;text-decoration:none}
+.brand img{height:34px;width:auto}
+.bar nav{display:flex;gap:28px;font-size:17px;font-weight:500}
+.bar nav a{text-decoration:none;padding:10px 0}
+.bar nav a:hover{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+
+.hero{background:var(--peach);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;min-height:min(700px,calc(100vh - 68px))}
+.hero h1{font-size:clamp(46px,6.4vw,88px);line-height:1;margin-bottom:26px}
+.hero .copy{padding:56px 0}
+.hero .copy>p{font-size:clamp(20px,1.7vw,23px);max-width:27em}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn:hover{background:var(--card);color:var(--ink)}
+.stage{position:relative;height:560px;align-self:end}
+.phone{border:3px solid var(--ink);border-radius:34px;background:var(--card);overflow:hidden}
+.stage .phone{position:absolute;width:290px;left:4%;top:28px}
+.stage .buddy{position:absolute;width:min(310px,58%);right:-2%;bottom:14px}
+
+section{padding:clamp(72px,9vw,124px) 0}
+h2{font-size:clamp(36px,4.6vw,62px);line-height:1.05}
+.head{max-width:760px;margin-bottom:52px}
+.head p{margin-top:18px;color:var(--sub);max-width:34em}
+
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.f{border-radius:28px;padding:36px 36px 0;height:590px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.f h3{font:500 34px/1.1 var(--serif);letter-spacing:-.015em;margin-bottom:12px}
+.f p{max-width:25em}
+.f .phone{width:270px;margin:30px 0 0;flex:none}
+.f .buddy{position:absolute;right:26px;bottom:24px;width:150px}
+.meals{background:var(--pink)}.people{background:var(--lilac)}.travel{background:var(--peach)}.visit{background:#F2E9E2}
+.sheet{background:var(--card);border:3px solid var(--ink);border-radius:18px;margin-top:30px;padding:22px 24px 40px;width:min(330px,82%);font-size:16px}
+.sheet b{display:block;font-size:19px}
+.sheet small{font-size:14px;color:var(--sub)}
+.days{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:16px 0 18px}
+.days i{aspect-ratio:1;border-radius:4px;background:var(--line)}.days i.on{background:var(--orange)}
+.sheet dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}
+.sheet dt{color:var(--sub)}.sheet dd{margin:0;border-bottom:1.5px solid var(--line)}
+
+.film{background:var(--ink);color:#fff}
+.film .wrap{display:grid;grid-template-columns:1fr 2fr;gap:52px;align-items:center}
+.film p{margin-top:18px;color:#E3D6CE}
+.film video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#000}
+
+.safe .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.safe dl{margin:0}
+.safe dl div{padding:22px 0;border-top:2px solid var(--ink)}
+.safe dt{font-weight:700;font-size:21px;margin-bottom:4px}
+.safe dd{margin:0;color:var(--sub)}
+.safe .more{margin-top:26px}
+
+.news{padding-top:0}
+.news ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.news li{border-top:2px solid var(--ink);padding-top:16px}
+.news b{display:block;font:500 27px/1.15 var(--serif);margin-bottom:8px}
+.news span{color:var(--sub);font-size:17px}
+
+.contact{background:var(--lilac)}
+.contact .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.contact p{margin:18px 0 30px;max-width:33em}
+.contact img{width:240px}
+footer{padding:34px 0 48px;font-size:16px;color:var(--sub)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:14px 40px}
+footer p{max-width:46em}
+
+@media (max-width:900px){
+  .hero .wrap,.film .wrap,.safe .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .wrap{gap:0}.hero .copy{padding:48px 0 12px}
+  .stage{height:430px;width:100%;max-width:440px}.stage .phone{width:230px;left:0}
+  .safe .wrap{gap:40px}.film .wrap{gap:32px}
+  .news ul{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:760px){
+  body{font-size:18px}
+  .feat{grid-template-columns:minmax(0,1fr)}
+  .f{padding:28px 24px 0;height:560px}.f .phone{width:230px}.f .buddy{width:104px;right:14px}.visit{height:auto;padding-bottom:28px}.visit .buddy{display:none}.visit .sheet{width:100%}
+  .bar nav{gap:18px;font-size:16px}.bar nav .opt{display:none}
+  .contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.contact img{width:160px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/"><img src="media/logo.png" alt="" width="318" height="360">Dialight</a>
+  <nav aria-label="Main"><a href="#features">Features</a><a class="opt" href="#film">Film</a><a class="opt" href="#safety">Safety</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="main">
+<div class="hero"><div class="wrap">
+  <div class="copy">
+    <h1>Life is bigger than dialysis.</h1>
+    <p>Dialight helps families decide what to cook, find people who understand, and plan time away from home.</p>
+    <div class="acts"><a class="btn dark" href="#contact">Get in touch</a><a class="btn" href="#film">Watch the film</a></div>
+  </div>
+  <div class="stage">
+    <div class="phone"><img src="media/hero-eat.jpg" width="600" height="1300" alt="Dialight meals screen, with breakfast and lunch planned from a lab report"></div>
+    <img class="buddy" src="media/ll_eat.png" width="269" height="320" alt="Liangliang, the purple Dialight mascot, eating from a bowl">
+  </div>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <div class="head"><h2>Help for the days between treatments.</h2>
+  <p>Dialight is a WeChat mini-program, now in a pilot with families in China.</p></div>
+  <div class="feat">
+    <article class="f meals"><h3>Meals</h3><p>Three meals a day that fit the latest lab report, starting with what is already in the fridge.</p>
+      <div class="phone"><img loading="lazy" src="media/hero-eat.jpg" width="600" height="1300" alt="Today’s meals in Dialight"></div><img class="buddy" loading="lazy" src="media/ll_rest.png" width="320" height="291" alt=""></article>
+    <article class="f people"><h3>Community</h3><p>Ask people who have been there, about fluid control, going out, work and living alone.</p>
+      <div class="phone"><img loading="lazy" src="media/hero-canteen.jpg" width="600" height="1300" alt="Posts from patients in the Dialight community"></div><img class="buddy" loading="lazy" src="media/ll_phone.png" width="233" height="320" alt=""></article>
+    <article class="f travel"><h3>Travel</h3><p>Dialysis centres by city, and a checklist for the first long trip.</p>
+      <div class="phone"><img loading="lazy" src="media/hero-go.jpg" width="600" height="1300" alt="City guides in Dialight, with a first-trip checklist"></div><img class="buddy" loading="lazy" src="media/ll_travel.png" width="277" height="320" alt=""></article>
+    <article class="f visit"><h3>Your next visit</h3><p>A month of meals on one page, with space for the doctor’s notes.</p>
+      <div class="sheet" role="img" aria-label="Example diet log with 12 of 30 days recorded and blank lines for readings and doctor’s notes"><b>Diet log</b><small>Example month, 12 of 30 days logged</small><div class="days" id="days"></div><dl><dt>Dry weight</dt><dd></dd><dt>Blood pressure</dt><dd></dd><dt>Diet plan</dt><dd></dd><dt>Next visit</dt><dd></dd></dl></div><img class="buddy" loading="lazy" src="media/ll_book.png" width="244" height="320" alt=""></article>
+  </div>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <div><h2>From lab report to dinner.</h2><p>Fifteen seconds, no sound.</p></div>
+  <video controls muted playsinline preload="none" poster="media/dialight-film-poster.jpg" aria-label="Dialight film, 15 seconds, silent"><source src="media/dialight-film-15s.mp4" type="video/mp4"></video>
+</div></section>
+
+<section class="safe" id="safety"><div class="wrap">
+  <div><h2>The AI writes. Fixed rules set the limits.</h2>
+  <p class="more"><a href="https://chenliang-ai.github.io/dialight/">Read how we built and tested it</a></p></div>
+  <dl>
+    <div><dt>Limits come from the lab report</dt><dd>Potassium, phosphorus and sodium limits are calculated by fixed rules. The AI cannot change them.</dd></div>
+    <div><dt>Food values come from a checked table</dt><dd>243 foods, each reviewed by a physician and a dietitian.</dd></div>
+    <div><dt>Every plan is checked before it is shown</dt><dd>A dish that breaks a limit is swapped. If the AI is offline, the rules make the plan without it.</dd></div>
+  </dl>
+</div></section>
+
+<section class="news"><div class="wrap"><h2>Recognition</h2>
+  <ul>
+    <li><b>Annual Social Value Award</b><span>2026 S-Makers Program, Tencent’s S Conference</span></li>
+    <li><b>Second place</b><span>Tsinghua SDG Open Innovation Marathon × S-Makers 2026</span></li>
+    <li><b>Covered by CCTV</b><span>China’s national broadcaster</span></li>
+  </ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div><h2>Work with us.</h2><p>We would like to hear from dialysis families, clinicians, dialysis centres and community partners.</p>
+  <a class="btn dark" href="mailto:alphee@berkeley.edu?subject=Dialight">Email the team</a></div>
+  <img loading="lazy" src="media/ll_phone.png" width="233" height="320" alt="">
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Dialight supports everyday decisions. It does not diagnose or treat, and it does not replace advice from your care team. In an emergency, call your local emergency number.</p>
+  <span>© 2026 Dialight</span>
+</div></footer>
+<script>
+var on=[1,2,3,5,8,9,12,15,16,20,24,27],h='';for(var i=1;i<31;i++)h+='<i'+(on.indexOf(i)>-1?' class="on"':'')+'></i>';document.getElementById('days').innerHTML=h;
+</script>
+</body>
+</html>
